@@ -1,0 +1,6 @@
+{
+  "name": "Healthcare Appointment Manager",
+  "description": "A full-stack, AI-powered healthcare appointment booking and patient follow-up management platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
